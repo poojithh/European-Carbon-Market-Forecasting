@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Data files
+data/*.xlsx
+data/*.xls
+data/*.csv
+!data/latest_auction.xlsx
+
+# Credentials
+config/credentials.json
+config/token.json
+token.json
+
+# Output files
+output/
+output_plots/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MongoDB
+*.log
+
+# Models
+models/*.h5
+models/*.pkl
+
+# Archives
+archive/
+output/
+output_plots/
+data/
+invoices/
+docs/
+models/
+config/
+notebooks/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+trading-log-analysis/
+tests/
+trading-automation/
+trade_testing/
